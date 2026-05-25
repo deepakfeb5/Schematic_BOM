@@ -1,0 +1,7 @@
+generated_by: Agentic Hardware Checker + Part-DB + EDS Export
+source_types:
+- schematic_pdf
+- bom
+- netlist
+- datasheet_pdfs
+note: Manual verification required before production or Part-DB import.

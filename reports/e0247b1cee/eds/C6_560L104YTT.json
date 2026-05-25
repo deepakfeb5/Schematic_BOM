@@ -1,0 +1,28 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "560L104YTT",
+  "name": "560L104YTT",
+  "description": "CAP, SMD, BROADBAND, 16kHz- 40GHz, 0402, 0.1uF, 16V, 25%",
+  "references": [
+    "C6"
+  ],
+  "package": "0402",
+  "footprint": "",
+  "symbol": "Device:C",
+  "datasheet": "",
+  "specifications": {},
+  "pinSpec": [
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "$1N2780"
+    },
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "GND"
+    }
+  ]
+}

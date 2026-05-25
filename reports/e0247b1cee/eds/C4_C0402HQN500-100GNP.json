@@ -1,0 +1,28 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "C0402HQN500-100GNP",
+  "name": "C0402HQN500-100GNP",
+  "description": "CAP,SMD,0402,NPO,10pF,50V,2%",
+  "references": [
+    "C4"
+  ],
+  "package": "0402",
+  "footprint": "",
+  "symbol": "Device:C",
+  "datasheet": "",
+  "specifications": {},
+  "pinSpec": [
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "$1N2246"
+    },
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "GND"
+    }
+  ]
+}

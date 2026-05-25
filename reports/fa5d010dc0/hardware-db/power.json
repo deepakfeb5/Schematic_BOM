@@ -1,0 +1,163 @@
+{
+  "rails": [
+    {
+      "net": "+5V",
+      "kind": "named_power"
+    },
+    {
+      "net": "GND",
+      "kind": "ground"
+    },
+    {
+      "net": "$1N2969",
+      "kind": "feedback"
+    },
+    {
+      "net": "$1N2911",
+      "kind": "regulator_input"
+    },
+    {
+      "net": "$1N3216",
+      "kind": "bypass"
+    },
+    {
+      "net": "$1N2250",
+      "kind": "regulator_output"
+    }
+  ],
+  "power_components": [
+    {
+      "ref": "U1",
+      "mpn": "CMD263P3",
+      "value": "",
+      "description": "IC, RF AMP, 5-11GHz, 22dB GAIN, 16 PIN QFN",
+      "package": "QFN",
+      "footprint": "",
+      "symbol": "IC/Regulator",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "14",
+          "name": "14",
+          "net": "$1N2246"
+        },
+        {
+          "terminalIdentifier": "11",
+          "name": "11",
+          "net": "$1N2780"
+        },
+        {
+          "terminalIdentifier": "10",
+          "name": "10",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "5",
+          "name": "5",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "13",
+          "name": "13",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "15",
+          "name": "15",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "6",
+          "name": "6",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "7",
+          "name": "7",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "9",
+          "name": "9",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "12",
+          "name": "12",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "17",
+          "name": "17",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "8",
+          "name": "8",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "16",
+          "name": "16",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2792"
+        }
+      ]
+    },
+    {
+      "ref": "U3",
+      "mpn": "MIC5305YMLTR",
+      "value": "",
+      "description": "IC, LDO REGULATOR, ADJUSTABLE, 1.25V, 0.15A, 6PIN MLF",
+      "package": "",
+      "footprint": "",
+      "symbol": "IC/Regulator",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "5",
+          "name": "ADJ",
+          "net": "$1N2969"
+        },
+        {
+          "terminalIdentifier": "6",
+          "name": "VIN",
+          "net": "$1N2911"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "EN",
+          "net": "$1N3216"
+        },
+        {
+          "terminalIdentifier": "3",
+          "name": "BYP",
+          "net": "$1N3216"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "7",
+          "name": "EPAD",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "4",
+          "name": "VOUT",
+          "net": "$1N2250"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "MIC5305YMLTR",
+  "description": "example",
+  "package": "MLF",
+  "footprint": "",
+  "symbol": "",
+  "specifications": {"input_voltage": "example"},
+  "pinSpec": [{"terminalIdentifier": "1", "name": "EN", "description": "Enable input"}]
+}

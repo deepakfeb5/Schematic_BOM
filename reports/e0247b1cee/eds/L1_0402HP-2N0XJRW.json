@@ -1,0 +1,28 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "0402HP-2N0XJRW",
+  "name": "0402HP-2N0XJRW",
+  "description": "IND 2.0nH 5% 0402",
+  "references": [
+    "L1"
+  ],
+  "package": "0402",
+  "footprint": "",
+  "symbol": "Device:L",
+  "datasheet": "",
+  "specifications": {},
+  "pinSpec": [
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "$1N2246"
+    },
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "$1N2323"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "CR0402-FX-17R8GLF",
+  "name": "CR0402-FX-17R8GLF",
+  "description": "RES 17.8 Ohms 1% 1/16W 50V 0402",
+  "references": [
+    "R1"
+  ],
+  "package": "0402",
+  "footprint": "",
+  "symbol": "Device:R",
+  "datasheet": "",
+  "specifications": {},
+  "pinSpec": [
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "$1N3216"
+    },
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "$1N460"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "CRCW04021K21FKED",
+  "name": "CRCW04021K21FKED",
+  "description": "RES 1.21K 1% 1/16W 0402",
+  "references": [
+    "R7"
+  ],
+  "package": "0402",
+  "footprint": "",
+  "symbol": "Device:R",
+  "datasheet": "",
+  "specifications": {},
+  "pinSpec": [
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "$1N2969"
+    },
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "GND"
+    }
+  ]
+}

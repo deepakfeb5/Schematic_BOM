@@ -1,0 +1,331 @@
+[
+  {
+    "status": "WARN",
+    "category": "BOM/ERC",
+    "title": "All netlist refs are present in BOM",
+    "evidence": "Missing in BOM: J2, J3",
+    "recommendation": "Fix BOM export or add missing components."
+  },
+  {
+    "status": "PASS",
+    "category": "BOM/ERC",
+    "title": "All BOM refs are used in netlist",
+    "evidence": "BOM-only refs: none",
+    "recommendation": "No action."
+  },
+  {
+    "status": "PASS",
+    "category": "Connectivity",
+    "title": "No unintended single-pin nets",
+    "evidence": "Single-pin nets: none",
+    "recommendation": "Review naming fragments, missing labels, and unconnected pins."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "$1N2250 has multiple connections",
+    "evidence": "Refs=C1, C24, FB1, R6, U3",
+    "recommendation": "No action."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "$1N2250 has capacitance/decoupling",
+    "evidence": "Caps=C1, C24",
+    "recommendation": "Check whether this rail needs capacitor."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "$1N2911 has multiple connections",
+    "evidence": "Refs=C25, U3",
+    "recommendation": "No action."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "$1N2911 has capacitance/decoupling",
+    "evidence": "Caps=C25",
+    "recommendation": "Check whether this rail needs capacitor."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "$1N2969 has multiple connections",
+    "evidence": "Refs=R6, R7, U3",
+    "recommendation": "No action."
+  },
+  {
+    "status": "WARN",
+    "category": "Power rails",
+    "title": "$1N2969 has capacitance/decoupling",
+    "evidence": "Caps=none",
+    "recommendation": "Check whether this rail needs capacitor."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "$1N3216 has multiple connections",
+    "evidence": "Refs=C3, R1, U3",
+    "recommendation": "No action."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "$1N3216 has capacitance/decoupling",
+    "evidence": "Caps=C3",
+    "recommendation": "Check whether this rail needs capacitor."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "+5V has multiple connections",
+    "evidence": "Refs=C22, FB2, L5",
+    "recommendation": "No action."
+  },
+  {
+    "status": "PASS",
+    "category": "Power rails",
+    "title": "+5V has capacitance/decoupling",
+    "evidence": "Caps=C22",
+    "recommendation": "Check whether this rail needs capacitor."
+  },
+  {
+    "status": "PASS",
+    "category": "Power IC ERC",
+    "title": "U3 VIN/VOUT path",
+    "evidence": "Pins={'ADJ': '$1N2969', 'VIN': '$1N2911', 'EN': '$1N3216', 'BYP': '$1N3216', 'GND': 'GND', 'EPAD': 'GND', 'VOUT': '$1N2250'}",
+    "recommendation": "Detected $1N2911 -> U3 -> $1N2250"
+  },
+  {
+    "status": "PASS",
+    "category": "Power IC ERC",
+    "title": "U3 GND/EPAD connection",
+    "evidence": "Pins={'ADJ': '$1N2969', 'VIN': '$1N2911', 'EN': '$1N3216', 'BYP': '$1N3216', 'GND': 'GND', 'EPAD': 'GND', 'VOUT': '$1N2250'}",
+    "recommendation": "GND/thermal pad must be connected correctly."
+  },
+  {
+    "status": "INFO",
+    "category": "PDF scan",
+    "title": "PDF text contains GND",
+    "evidence": "GND",
+    "recommendation": "PDF text is supportive only; netlist remains source of truth."
+  },
+  {
+    "status": "INFO",
+    "category": "PDF scan",
+    "title": "PDF text contains +5V",
+    "evidence": "+5V",
+    "recommendation": "PDF text is supportive only; netlist remains source of truth."
+  },
+  {
+    "status": "INFO",
+    "category": "PDF scan",
+    "title": "PDF text contains VOUT",
+    "evidence": "VOUT",
+    "recommendation": "PDF text is supportive only; netlist remains source of truth."
+  },
+  {
+    "status": "INFO",
+    "category": "PDF scan",
+    "title": "PDF text contains VIN",
+    "evidence": "VIN",
+    "recommendation": "PDF text is supportive only; netlist remains source of truth."
+  },
+  {
+    "status": "INFO",
+    "category": "PDF scan",
+    "title": "PDF text contains EN",
+    "evidence": "EN",
+    "recommendation": "PDF text is supportive only; netlist remains source of truth."
+  },
+  {
+    "status": "PASS",
+    "category": "BOM",
+    "title": "Critical MPNs present",
+    "evidence": "Missing MPN refs: none",
+    "recommendation": "Add MPNs for ICs/connectors/critical parts."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Datasheets",
+    "title": "Critical parts have datasheet match",
+    "evidence": "No match refs: U3",
+    "recommendation": "Upload datasheet PDFs or add datasheet URLs before Part-DB import."
+  },
+  {
+    "status": "PASS",
+    "category": "Power",
+    "title": "Power ICs detected",
+    "evidence": "U3",
+    "recommendation": "Review against datasheet."
+  },
+  {
+    "status": "INFO",
+    "category": "Checklist source",
+    "title": "Schematic markdown checklist loaded",
+    "evidence": "Items loaded=18",
+    "recommendation": "Replace with official pcb-checklist if desired."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Layout DRC",
+    "title": "Layout DRC clean",
+    "evidence": "No PCB layout database uploaded.",
+    "recommendation": "Run DRC in CAD tool."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Decoupling",
+    "title": "Capacitors placed close to IC power pins",
+    "evidence": "Capacitors detected: C1, C2, C22, C23, C24, C25, C3, C4, C5, C6",
+    "recommendation": "Verify placement and loop area."
+  },
+  {
+    "status": "INFO",
+    "category": "RF / controlled impedance",
+    "title": "RF/coax layout review",
+    "evidence": "No obvious RF/coax hint from BOM.",
+    "recommendation": "Verify impedance and return path."
+  },
+  {
+    "status": "INFO",
+    "category": "Checklist source",
+    "title": "Layout markdown checklist loaded",
+    "evidence": "Items loaded=13",
+    "recommendation": "Replace with official checklist if desired."
+  },
+  {
+    "status": "WARN",
+    "category": "BOM Completeness",
+    "title": "Every schematic reference designator exists in the BOM",
+    "evidence": "Missing in BOM: J2, J3",
+    "recommendation": "Fix BOM export or add missing references."
+  },
+  {
+    "status": "PASS",
+    "category": "BOM Completeness",
+    "title": "Every BOM reference designator exists in the schematic/netlist",
+    "evidence": "BOM-only refs: none",
+    "recommendation": "Review DNP / mechanical / test-only parts."
+  },
+  {
+    "status": "PASS",
+    "category": "BOM Completeness",
+    "title": "Quantity matches grouped reference designators",
+    "evidence": "Duplicate exploded refs: none",
+    "recommendation": "Review grouped BOM quantity and reference expansion."
+  },
+  {
+    "status": "PASS",
+    "category": "BOM Completeness",
+    "title": "MPN is present for all ICs, connectors, RF parts, regulators, and critical passives",
+    "evidence": "Missing MPN: none",
+    "recommendation": "Populate manufacturer part numbers before Part-DB import."
+  },
+  {
+    "status": "PASS",
+    "category": "BOM Completeness",
+    "title": "Value field is populated for R, C, L, ferrite bead, crystal, fuse, and diode parts",
+    "evidence": "Missing value/description: none",
+    "recommendation": "Add value, tolerance, voltage/current/power ratings."
+  },
+  {
+    "status": "MANUAL",
+    "category": "BOM Completeness",
+    "title": "Package/case is specified",
+    "evidence": "Missing package/case: U3",
+    "recommendation": "Extract package/case from datasheet or CAD footprint."
+  },
+  {
+    "status": "MANUAL",
+    "category": "BOM Completeness",
+    "title": "Footprint field is specified",
+    "evidence": "Missing footprint: FB1, FB2, U1, U3",
+    "recommendation": "Map each part to approved KiCad/Cadence footprint."
+  },
+  {
+    "status": "PASS",
+    "category": "BOM Completeness",
+    "title": "Symbol field is specified",
+    "evidence": "Missing symbol: none",
+    "recommendation": "Map each part to approved schematic symbol."
+  },
+  {
+    "status": "MANUAL",
+    "category": "BOM Completeness",
+    "title": "Datasheet PDF or datasheet URL is attached for all critical parts",
+    "evidence": "Missing datasheet match: FB1, FB2, U3",
+    "recommendation": "Upload datasheet PDFs or add datasheet URL in Part-DB."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Symbol Checklist",
+    "title": "Symbol pin numbers match datasheet",
+    "evidence": "Netlist pins available for 21 refs",
+    "recommendation": "Open symbol library and compare pin numbers against datasheet."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Symbol Checklist",
+    "title": "Symbol pin names match datasheet",
+    "evidence": "Pin names from netlist/datasheet are available where parsed.",
+    "recommendation": "Compare symbol pin names to datasheet pin table."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Symbol Checklist",
+    "title": "Thermal pad / exposed pad pin exists when required",
+    "evidence": "Refs with pad/GND-like pins: U3",
+    "recommendation": "Verify exposed pad exists and connects to datasheet-recommended net."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Symbol Checklist",
+    "title": "Connector symbols show correct pin order and orientation",
+    "evidence": "Connectors: J2, J3",
+    "recommendation": "Verify mating connector, orientation, and pin numbering."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Symbol Checklist",
+    "title": "RF connector symbols identify signal and shield/ground pins clearly",
+    "evidence": "RF/coax refs: U1",
+    "recommendation": "Review signal/shield pins and controlled-impedance intent."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Symbol-to-Footprint Consistency",
+    "title": "Symbol pin count matches footprint pad count",
+    "evidence": "Requires CAD symbol and footprint library for full automatic verification.",
+    "recommendation": "Use KiCad/Cadence library checks and verify pad numbers."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Symbol-to-Footprint Consistency",
+    "title": "Connector pin numbering matches footprint orientation",
+    "evidence": "Connector refs: J2, J3",
+    "recommendation": "Open PCB footprint and verify pin-1 marker and mating orientation."
+  },
+  {
+    "status": "MANUAL",
+    "category": "Database / Part-DB Fields",
+    "title": "Electrical parameters are stored as searchable fields",
+    "evidence": "Missing parameters: U3",
+    "recommendation": "Extract voltage/current/temperature/package data from datasheets."
+  },
+  {
+    "status": "PASS",
+    "category": "Database / Part-DB Fields",
+    "title": "Pin list is stored for ICs/connectors where available",
+    "evidence": "Missing pin list: none",
+    "recommendation": "Upload datasheet PDFs or use symbol/netlist pin data."
+  },
+  {
+    "status": "INFO",
+    "category": "Checklist source",
+    "title": "BOM and symbol markdown checklist loaded",
+    "evidence": "Items loaded=57 from checklist_rules/bom-symbol-checklist.md",
+    "recommendation": "Edit this markdown file to customize your review policy."
+  }
+]

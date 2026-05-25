@@ -1,0 +1,1433 @@
+{
+  "status": "success",
+  "session_id": "e0247b1cee",
+  "has_netlist": true,
+  "summary": {
+    "bom_components": 19,
+    "netlist_components": 21,
+    "total_nets": 11,
+    "power_components": [
+      "U3"
+    ],
+    "important_nets": [
+      "+5V",
+      "GND",
+      "$1N2969",
+      "$1N2911",
+      "$1N3216",
+      "$1N2250"
+    ],
+    "datasheets": 2
+  },
+  "erc_checks": [
+    {
+      "status": "WARN",
+      "category": "BOM/ERC",
+      "title": "All netlist refs are present in BOM",
+      "evidence": "Missing in BOM: J2, J3",
+      "recommendation": "Fix BOM export or add missing components."
+    },
+    {
+      "status": "PASS",
+      "category": "BOM/ERC",
+      "title": "All BOM refs are used in netlist",
+      "evidence": "BOM-only refs: none",
+      "recommendation": "No action."
+    },
+    {
+      "status": "PASS",
+      "category": "Connectivity",
+      "title": "No unintended single-pin nets",
+      "evidence": "Single-pin nets: none",
+      "recommendation": "Review naming fragments, missing labels, and unconnected pins."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "$1N2250 has multiple connections",
+      "evidence": "Refs=C1, C24, FB1, R6, U3",
+      "recommendation": "No action."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "$1N2250 has capacitance/decoupling",
+      "evidence": "Caps=C1, C24",
+      "recommendation": "Check whether this rail needs capacitor."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "$1N2911 has multiple connections",
+      "evidence": "Refs=C25, U3",
+      "recommendation": "No action."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "$1N2911 has capacitance/decoupling",
+      "evidence": "Caps=C25",
+      "recommendation": "Check whether this rail needs capacitor."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "$1N2969 has multiple connections",
+      "evidence": "Refs=R6, R7, U3",
+      "recommendation": "No action."
+    },
+    {
+      "status": "WARN",
+      "category": "Power rails",
+      "title": "$1N2969 has capacitance/decoupling",
+      "evidence": "Caps=none",
+      "recommendation": "Check whether this rail needs capacitor."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "$1N3216 has multiple connections",
+      "evidence": "Refs=C3, R1, U3",
+      "recommendation": "No action."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "$1N3216 has capacitance/decoupling",
+      "evidence": "Caps=C3",
+      "recommendation": "Check whether this rail needs capacitor."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "+5V has multiple connections",
+      "evidence": "Refs=C22, FB2, L5",
+      "recommendation": "No action."
+    },
+    {
+      "status": "PASS",
+      "category": "Power rails",
+      "title": "+5V has capacitance/decoupling",
+      "evidence": "Caps=C22",
+      "recommendation": "Check whether this rail needs capacitor."
+    },
+    {
+      "status": "PASS",
+      "category": "Power IC ERC",
+      "title": "U3 VIN/VOUT path",
+      "evidence": "Pins={'ADJ': '$1N2969', 'VIN': '$1N2911', 'EN': '$1N3216', 'BYP': '$1N3216', 'GND': 'GND', 'EPAD': 'GND', 'VOUT': '$1N2250'}",
+      "recommendation": "Detected $1N2911 -> U3 -> $1N2250"
+    },
+    {
+      "status": "PASS",
+      "category": "Power IC ERC",
+      "title": "U3 GND/EPAD connection",
+      "evidence": "Pins={'ADJ': '$1N2969', 'VIN': '$1N2911', 'EN': '$1N3216', 'BYP': '$1N3216', 'GND': 'GND', 'EPAD': 'GND', 'VOUT': '$1N2250'}",
+      "recommendation": "GND/thermal pad must be connected correctly."
+    },
+    {
+      "status": "INFO",
+      "category": "PDF scan",
+      "title": "PDF text contains GND",
+      "evidence": "GND",
+      "recommendation": "PDF text is supportive only; netlist remains source of truth."
+    },
+    {
+      "status": "INFO",
+      "category": "PDF scan",
+      "title": "PDF text contains +5V",
+      "evidence": "+5V",
+      "recommendation": "PDF text is supportive only; netlist remains source of truth."
+    },
+    {
+      "status": "INFO",
+      "category": "PDF scan",
+      "title": "PDF text contains VOUT",
+      "evidence": "VOUT",
+      "recommendation": "PDF text is supportive only; netlist remains source of truth."
+    },
+    {
+      "status": "INFO",
+      "category": "PDF scan",
+      "title": "PDF text contains VIN",
+      "evidence": "VIN",
+      "recommendation": "PDF text is supportive only; netlist remains source of truth."
+    },
+    {
+      "status": "INFO",
+      "category": "PDF scan",
+      "title": "PDF text contains EN",
+      "evidence": "EN",
+      "recommendation": "PDF text is supportive only; netlist remains source of truth."
+    }
+  ],
+  "schematic_checks": [
+    {
+      "status": "PASS",
+      "category": "BOM",
+      "title": "Critical MPNs present",
+      "evidence": "Missing MPN refs: none",
+      "recommendation": "Add MPNs for ICs/connectors/critical parts."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Datasheets",
+      "title": "Critical parts have datasheet match",
+      "evidence": "No match refs: U3",
+      "recommendation": "Upload datasheet PDFs or add datasheet URLs before Part-DB import."
+    },
+    {
+      "status": "PASS",
+      "category": "Power",
+      "title": "Power ICs detected",
+      "evidence": "U3",
+      "recommendation": "Review against datasheet."
+    },
+    {
+      "status": "INFO",
+      "category": "Checklist source",
+      "title": "Schematic markdown checklist loaded",
+      "evidence": "Items loaded=18",
+      "recommendation": "Replace with official pcb-checklist if desired."
+    }
+  ],
+  "layout_checks": [
+    {
+      "status": "MANUAL",
+      "category": "Layout DRC",
+      "title": "Layout DRC clean",
+      "evidence": "No PCB layout database uploaded.",
+      "recommendation": "Run DRC in CAD tool."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Decoupling",
+      "title": "Capacitors placed close to IC power pins",
+      "evidence": "Capacitors detected: C1, C2, C22, C23, C24, C25, C3, C4, C5, C6",
+      "recommendation": "Verify placement and loop area."
+    },
+    {
+      "status": "INFO",
+      "category": "RF / controlled impedance",
+      "title": "RF/coax layout review",
+      "evidence": "No obvious RF/coax hint from BOM.",
+      "recommendation": "Verify impedance and return path."
+    },
+    {
+      "status": "INFO",
+      "category": "Checklist source",
+      "title": "Layout markdown checklist loaded",
+      "evidence": "Items loaded=13",
+      "recommendation": "Replace with official checklist if desired."
+    }
+  ],
+  "bom_symbol_checks": [
+    {
+      "status": "WARN",
+      "category": "BOM Completeness",
+      "title": "Every schematic reference designator exists in the BOM",
+      "evidence": "Missing in BOM: J2, J3",
+      "recommendation": "Fix BOM export or add missing references."
+    },
+    {
+      "status": "PASS",
+      "category": "BOM Completeness",
+      "title": "Every BOM reference designator exists in the schematic/netlist",
+      "evidence": "BOM-only refs: none",
+      "recommendation": "Review DNP / mechanical / test-only parts."
+    },
+    {
+      "status": "PASS",
+      "category": "BOM Completeness",
+      "title": "Quantity matches grouped reference designators",
+      "evidence": "Duplicate exploded refs: none",
+      "recommendation": "Review grouped BOM quantity and reference expansion."
+    },
+    {
+      "status": "PASS",
+      "category": "BOM Completeness",
+      "title": "MPN is present for all ICs, connectors, RF parts, regulators, and critical passives",
+      "evidence": "Missing MPN: none",
+      "recommendation": "Populate manufacturer part numbers before Part-DB import."
+    },
+    {
+      "status": "PASS",
+      "category": "BOM Completeness",
+      "title": "Value field is populated for R, C, L, ferrite bead, crystal, fuse, and diode parts",
+      "evidence": "Missing value/description: none",
+      "recommendation": "Add value, tolerance, voltage/current/power ratings."
+    },
+    {
+      "status": "MANUAL",
+      "category": "BOM Completeness",
+      "title": "Package/case is specified",
+      "evidence": "Missing package/case: U3",
+      "recommendation": "Extract package/case from datasheet or CAD footprint."
+    },
+    {
+      "status": "MANUAL",
+      "category": "BOM Completeness",
+      "title": "Footprint field is specified",
+      "evidence": "Missing footprint: FB1, FB2, U1, U3",
+      "recommendation": "Map each part to approved KiCad/Cadence footprint."
+    },
+    {
+      "status": "PASS",
+      "category": "BOM Completeness",
+      "title": "Symbol field is specified",
+      "evidence": "Missing symbol: none",
+      "recommendation": "Map each part to approved schematic symbol."
+    },
+    {
+      "status": "MANUAL",
+      "category": "BOM Completeness",
+      "title": "Datasheet PDF or datasheet URL is attached for all critical parts",
+      "evidence": "Missing datasheet match: FB1, FB2, U3",
+      "recommendation": "Upload datasheet PDFs or add datasheet URL in Part-DB."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Symbol Checklist",
+      "title": "Symbol pin numbers match datasheet",
+      "evidence": "Netlist pins available for 21 refs",
+      "recommendation": "Open symbol library and compare pin numbers against datasheet."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Symbol Checklist",
+      "title": "Symbol pin names match datasheet",
+      "evidence": "Pin names from netlist/datasheet are available where parsed.",
+      "recommendation": "Compare symbol pin names to datasheet pin table."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Symbol Checklist",
+      "title": "Thermal pad / exposed pad pin exists when required",
+      "evidence": "Refs with pad/GND-like pins: U3",
+      "recommendation": "Verify exposed pad exists and connects to datasheet-recommended net."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Symbol Checklist",
+      "title": "Connector symbols show correct pin order and orientation",
+      "evidence": "Connectors: J2, J3",
+      "recommendation": "Verify mating connector, orientation, and pin numbering."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Symbol Checklist",
+      "title": "RF connector symbols identify signal and shield/ground pins clearly",
+      "evidence": "RF/coax refs: U1",
+      "recommendation": "Review signal/shield pins and controlled-impedance intent."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Symbol-to-Footprint Consistency",
+      "title": "Symbol pin count matches footprint pad count",
+      "evidence": "Requires CAD symbol and footprint library for full automatic verification.",
+      "recommendation": "Use KiCad/Cadence library checks and verify pad numbers."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Symbol-to-Footprint Consistency",
+      "title": "Connector pin numbering matches footprint orientation",
+      "evidence": "Connector refs: J2, J3",
+      "recommendation": "Open PCB footprint and verify pin-1 marker and mating orientation."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Database / Part-DB Fields",
+      "title": "Electrical parameters are stored as searchable fields",
+      "evidence": "Missing parameters: U3",
+      "recommendation": "Extract voltage/current/temperature/package data from datasheets."
+    },
+    {
+      "status": "PASS",
+      "category": "Database / Part-DB Fields",
+      "title": "Pin list is stored for ICs/connectors where available",
+      "evidence": "Missing pin list: none",
+      "recommendation": "Upload datasheet PDFs or use symbol/netlist pin data."
+    },
+    {
+      "status": "INFO",
+      "category": "Checklist source",
+      "title": "BOM and symbol markdown checklist loaded",
+      "evidence": "Items loaded=57 from checklist_rules/bom-symbol-checklist.md",
+      "recommendation": "Edit this markdown file to customize your review policy."
+    }
+  ],
+  "db_checks": [
+    {
+      "status": "PASS",
+      "category": "Part-DB",
+      "title": "MPN field completeness",
+      "evidence": "Missing: none",
+      "recommendation": "Populate MPN before import."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Part-DB",
+      "title": "Package field completeness",
+      "evidence": "Missing: U3",
+      "recommendation": "Add package/case from datasheet."
+    },
+    {
+      "status": "MANUAL",
+      "category": "Part-DB",
+      "title": "Footprint field completeness",
+      "evidence": "Missing: U1, U3",
+      "recommendation": "Map to KiCad/Cadence footprint."
+    },
+    {
+      "status": "PASS",
+      "category": "Part-DB",
+      "title": "Symbol field completeness",
+      "evidence": "Missing: none",
+      "recommendation": "Map to schematic symbol."
+    },
+    {
+      "status": "INFO",
+      "category": "Electronic Datasheet",
+      "title": "Datasheet PDFs processed",
+      "evidence": "2 datasheet PDFs; 1 BOM references matched",
+      "recommendation": "Upload more datasheets for better extraction."
+    },
+    {
+      "status": "PASS",
+      "category": "Export",
+      "title": "Part-DB CSV/JSON generated",
+      "evidence": "C:\\PROJECT\\component_bom\\Schematic\\agentic_hardware_checker_partdb_eds_bomsymbol_FIXED\\agentic_hardware_checker_partdb_eds_bomsymbol\\reports\\e0247b1cee\\partdb\\partdb_parts.csv | C:\\PROJECT\\component_bom\\Schematic\\agentic_hardware_checker_partdb_eds_bomsymbol_FIXED\\agentic_hardware_checker_partdb_eds_bomsymbol\\reports\\e0247b1cee\\partdb\\partdb_parts.json",
+      "recommendation": "Review/import into Part-DB after verification."
+    },
+    {
+      "status": "PASS",
+      "category": "Export",
+      "title": "Electronic Datasheet JSON generated",
+      "evidence": "19 EDS JSON files",
+      "recommendation": "Validate against your internal EDS schema."
+    }
+  ],
+  "status_counts": {
+    "PASS": 25,
+    "WARN": 3,
+    "FAIL": 0,
+    "MANUAL": 16,
+    "INFO": 10
+  },
+  "part_records": [
+    {
+      "ref": "C6",
+      "mpn": "560L104YTT",
+      "value": "",
+      "description": "CAP, SMD, BROADBAND, 16kHz- 40GHz, 0402, 0.1uF, 16V, 25%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "$1N2780"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "R7",
+      "mpn": "CRCW04021K21FKED",
+      "value": "",
+      "description": "RES 1.21K 1% 1/16W 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:R",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2969"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "C2",
+      "mpn": "C0402C102K5GACTU",
+      "value": "",
+      "description": "CAP,SMD,0402,NPO,1nF,50V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2323"
+        }
+      ]
+    },
+    {
+      "ref": "C23",
+      "mpn": "GRM155R61C105KA12D",
+      "value": "",
+      "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N460"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "C24",
+      "mpn": "C1005X5R1C105K",
+      "value": "",
+      "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2250"
+        }
+      ]
+    },
+    {
+      "ref": "C3",
+      "mpn": "CC0402KRX5R7BB105",
+      "value": "",
+      "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N3216"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "R6",
+      "mpn": "RK73H1ETTP2371F",
+      "value": "",
+      "description": "RES 2.37K Ohms 1% 1/16W 50V 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:R",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "$1N2969"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2250"
+        }
+      ]
+    },
+    {
+      "ref": "L1",
+      "mpn": "0402HP-2N0XJRW",
+      "value": "",
+      "description": "IND 2.0nH 5% 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:L",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2246"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "$1N2323"
+        }
+      ]
+    },
+    {
+      "ref": "L5",
+      "mpn": "0402HP-2N0XJRW",
+      "value": "",
+      "description": "IND 2.0nH 5% 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:L",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "$1N2780"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "+5V"
+        }
+      ]
+    },
+    {
+      "ref": "C22",
+      "mpn": "C0402HQN500-100GNP",
+      "value": "",
+      "description": "CAP,SMD,0402,NPO,10pF,50V,2%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "+5V"
+        }
+      ]
+    },
+    {
+      "ref": "C4",
+      "mpn": "C0402HQN500-100GNP",
+      "value": "",
+      "description": "CAP,SMD,0402,NPO,10pF,50V,2%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2246"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "mpn": "CR0402-FX-17R8GLF",
+      "value": "",
+      "description": "RES 17.8 Ohms 1% 1/16W 50V 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:R",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "$1N3216"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N460"
+        }
+      ]
+    },
+    {
+      "ref": "C1",
+      "mpn": "C1005X7R1H104K(050BB)",
+      "value": "",
+      "description": "CAP,SMD,0402,X7R,100nF,50V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2250"
+        }
+      ]
+    },
+    {
+      "ref": "C25",
+      "mpn": "C1005X7R1H104K(050BB)",
+      "value": "",
+      "description": "CAP,SMD,0402,X7R,100nF,50V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2911"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "C5",
+      "mpn": "C0402C101J5GAC7867",
+      "value": "",
+      "description": "CAP,SMD,0402,NPO,100pF,50V,5%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2246"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "FB1",
+      "mpn": "BLM15AX102SN1D",
+      "value": "",
+      "description": "FERRITE BEAD, 1000 OHM, 25%, 300mA, 0402, I TEMP",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:Ferrite_Bead",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "$1N2250"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2323"
+        }
+      ]
+    },
+    {
+      "ref": "FB2",
+      "mpn": "BLM15AX102SN1D",
+      "value": "",
+      "description": "FERRITE BEAD, 1000 OHM, 25%, 300mA, 0402, I TEMP",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:Ferrite_Bead",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "$1N460"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "+5V"
+        }
+      ]
+    },
+    {
+      "ref": "U1",
+      "mpn": "CMD263P3",
+      "value": "",
+      "description": "IC, RF AMP, 5-11GHz, 22dB GAIN, 16 PIN QFN",
+      "package": "QFN",
+      "footprint": "",
+      "symbol": "IC/Regulator",
+      "quantity": "1",
+      "datasheet": "e0247b1cee_datasheet_60c99e0bb1a44259b34b377c7da123b7_CMD263P3_Data_Sheet.pdf",
+      "parameters": {
+        "input_voltage": "3.6 V",
+        "temperature": "-40 85"
+      },
+      "pins": [
+        {
+          "terminalIdentifier": "14",
+          "name": "14",
+          "net": "$1N2246"
+        },
+        {
+          "terminalIdentifier": "11",
+          "name": "11",
+          "net": "$1N2780"
+        },
+        {
+          "terminalIdentifier": "10",
+          "name": "10",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "5",
+          "name": "5",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "13",
+          "name": "13",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "15",
+          "name": "15",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "3",
+          "name": "3",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "4",
+          "name": "4",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "6",
+          "name": "6",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "7",
+          "name": "7",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "9",
+          "name": "9",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "12",
+          "name": "12",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "17",
+          "name": "17",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "8",
+          "name": "8",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "16",
+          "name": "16",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "2",
+          "net": "$1N2792"
+        }
+      ]
+    },
+    {
+      "ref": "U3",
+      "mpn": "MIC5305YMLTR",
+      "value": "",
+      "description": "IC, LDO REGULATOR, ADJUSTABLE, 1.25V, 0.15A, 6PIN MLF",
+      "package": "",
+      "footprint": "",
+      "symbol": "IC/Regulator",
+      "quantity": "1",
+      "datasheet": "",
+      "parameters": {},
+      "pins": [
+        {
+          "terminalIdentifier": "5",
+          "name": "ADJ",
+          "net": "$1N2969"
+        },
+        {
+          "terminalIdentifier": "6",
+          "name": "VIN",
+          "net": "$1N2911"
+        },
+        {
+          "terminalIdentifier": "1",
+          "name": "EN",
+          "net": "$1N3216"
+        },
+        {
+          "terminalIdentifier": "3",
+          "name": "BYP",
+          "net": "$1N3216"
+        },
+        {
+          "terminalIdentifier": "2",
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "7",
+          "name": "EPAD",
+          "net": "GND"
+        },
+        {
+          "terminalIdentifier": "4",
+          "name": "VOUT",
+          "net": "$1N2250"
+        }
+      ]
+    }
+  ],
+  "part_table": [
+    {
+      "ref": "C6",
+      "mpn": "560L104YTT",
+      "description": "CAP, SMD, BROADBAND, 16kHz- 40GHz, 0402, 0.1uF, 16V, 25%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "R7",
+      "mpn": "CRCW04021K21FKED",
+      "description": "RES 1.21K 1% 1/16W 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:R",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C2",
+      "mpn": "C0402C102K5GACTU",
+      "description": "CAP,SMD,0402,NPO,1nF,50V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C23",
+      "mpn": "GRM155R61C105KA12D",
+      "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C24",
+      "mpn": "C1005X5R1C105K",
+      "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C3",
+      "mpn": "CC0402KRX5R7BB105",
+      "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "R6",
+      "mpn": "RK73H1ETTP2371F",
+      "description": "RES 2.37K Ohms 1% 1/16W 50V 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:R",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "L1",
+      "mpn": "0402HP-2N0XJRW",
+      "description": "IND 2.0nH 5% 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:L",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "L5",
+      "mpn": "0402HP-2N0XJRW",
+      "description": "IND 2.0nH 5% 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:L",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C22",
+      "mpn": "C0402HQN500-100GNP",
+      "description": "CAP,SMD,0402,NPO,10pF,50V,2%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C4",
+      "mpn": "C0402HQN500-100GNP",
+      "description": "CAP,SMD,0402,NPO,10pF,50V,2%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "R1",
+      "mpn": "CR0402-FX-17R8GLF",
+      "description": "RES 17.8 Ohms 1% 1/16W 50V 0402",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:R",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C1",
+      "mpn": "C1005X7R1H104K(050BB)",
+      "description": "CAP,SMD,0402,X7R,100nF,50V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C25",
+      "mpn": "C1005X7R1H104K(050BB)",
+      "description": "CAP,SMD,0402,X7R,100nF,50V,10%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "C5",
+      "mpn": "C0402C101J5GAC7867",
+      "description": "CAP,SMD,0402,NPO,100pF,50V,5%",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:C",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "FB1",
+      "mpn": "BLM15AX102SN1D",
+      "description": "FERRITE BEAD, 1000 OHM, 25%, 300mA, 0402, I TEMP",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:Ferrite_Bead",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "FB2",
+      "mpn": "BLM15AX102SN1D",
+      "description": "FERRITE BEAD, 1000 OHM, 25%, 300mA, 0402, I TEMP",
+      "package": "0402",
+      "footprint": "",
+      "symbol": "Device:Ferrite_Bead",
+      "datasheet": "",
+      "parameters": "{}"
+    },
+    {
+      "ref": "U1",
+      "mpn": "CMD263P3",
+      "description": "IC, RF AMP, 5-11GHz, 22dB GAIN, 16 PIN QFN",
+      "package": "QFN",
+      "footprint": "",
+      "symbol": "IC/Regulator",
+      "datasheet": "e0247b1cee_datasheet_60c99e0bb1a44259b34b377c7da123b7_CMD263P3_Data_Sheet.pdf",
+      "parameters": "{\"input_voltage\": \"3.6 V\", \"temperature\": \"-40 85\"}"
+    },
+    {
+      "ref": "U3",
+      "mpn": "MIC5305YMLTR",
+      "description": "IC, LDO REGULATOR, ADJUSTABLE, 1.25V, 0.15A, 6PIN MLF",
+      "package": "",
+      "footprint": "",
+      "symbol": "IC/Regulator",
+      "datasheet": "",
+      "parameters": "{}"
+    }
+  ],
+  "net_table": [
+    {
+      "net": "$1N2250",
+      "kind": "regulator_output",
+      "refs": "C1, C24, FB1, R6, U3"
+    },
+    {
+      "net": "$1N2911",
+      "kind": "regulator_input",
+      "refs": "C25, U3"
+    },
+    {
+      "net": "$1N2969",
+      "kind": "feedback",
+      "refs": "R6, R7, U3"
+    },
+    {
+      "net": "$1N3216",
+      "kind": "bypass",
+      "refs": "C3, R1, U3"
+    },
+    {
+      "net": "+5V",
+      "kind": "named_power",
+      "refs": "C22, FB2, L5"
+    },
+    {
+      "net": "GND",
+      "kind": "ground",
+      "refs": "C1, C2, C22, C23, C24, C25, C3, C4, C5, C6, R7, U1, U3"
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "net:+5V",
+        "label": "+5V",
+        "kind": "source",
+        "subtitle": "named_power"
+      },
+      {
+        "id": "net:GND",
+        "label": "GND",
+        "kind": "rail",
+        "subtitle": "ground"
+      },
+      {
+        "id": "net:$1N2969",
+        "label": "$1N2969",
+        "kind": "rail",
+        "subtitle": "feedback"
+      },
+      {
+        "id": "net:$1N2911",
+        "label": "$1N2911",
+        "kind": "rail",
+        "subtitle": "regulator_input"
+      },
+      {
+        "id": "net:$1N3216",
+        "label": "$1N3216",
+        "kind": "rail",
+        "subtitle": "bypass"
+      },
+      {
+        "id": "net:$1N2250",
+        "label": "$1N2250",
+        "kind": "rail",
+        "subtitle": "regulator_output"
+      },
+      {
+        "id": "comp:U3",
+        "label": "U3",
+        "kind": "regulator",
+        "subtitle": "MIC5305YMLTR"
+      },
+      {
+        "id": "load:C22",
+        "label": "C22",
+        "kind": "load",
+        "subtitle": "C0402HQN500-100GNP"
+      },
+      {
+        "id": "load:FB2",
+        "label": "FB2",
+        "kind": "load",
+        "subtitle": "BLM15AX102SN1D"
+      },
+      {
+        "id": "load:L5",
+        "label": "L5",
+        "kind": "load",
+        "subtitle": "0402HP-2N0XJRW"
+      },
+      {
+        "id": "load:R6",
+        "label": "R6",
+        "kind": "load",
+        "subtitle": "RK73H1ETTP2371F"
+      },
+      {
+        "id": "load:R7",
+        "label": "R7",
+        "kind": "load",
+        "subtitle": "CRCW04021K21FKED"
+      },
+      {
+        "id": "load:C25",
+        "label": "C25",
+        "kind": "load",
+        "subtitle": "C1005X7R1H104K(050BB)"
+      },
+      {
+        "id": "load:C3",
+        "label": "C3",
+        "kind": "load",
+        "subtitle": "CC0402KRX5R7BB105"
+      },
+      {
+        "id": "load:R1",
+        "label": "R1",
+        "kind": "load",
+        "subtitle": "CR0402-FX-17R8GLF"
+      },
+      {
+        "id": "load:C1",
+        "label": "C1",
+        "kind": "load",
+        "subtitle": "C1005X7R1H104K(050BB)"
+      },
+      {
+        "id": "load:C24",
+        "label": "C24",
+        "kind": "load",
+        "subtitle": "C1005X5R1C105K"
+      },
+      {
+        "id": "load:FB1",
+        "label": "FB1",
+        "kind": "load",
+        "subtitle": "BLM15AX102SN1D"
+      }
+    ],
+    "links": [
+      {
+        "source": "net:$1N2969",
+        "target": "comp:U3",
+        "label": "ADJ"
+      },
+      {
+        "source": "net:$1N2911",
+        "target": "comp:U3",
+        "label": "input"
+      },
+      {
+        "source": "net:$1N3216",
+        "target": "comp:U3",
+        "label": "EN"
+      },
+      {
+        "source": "net:$1N3216",
+        "target": "comp:U3",
+        "label": "BYP"
+      },
+      {
+        "source": "comp:U3",
+        "target": "net:GND",
+        "label": "ground"
+      },
+      {
+        "source": "comp:U3",
+        "target": "net:$1N2250",
+        "label": "output"
+      },
+      {
+        "source": "net:+5V",
+        "target": "load:C22",
+        "label": "connected"
+      },
+      {
+        "source": "net:+5V",
+        "target": "load:FB2",
+        "label": "connected"
+      },
+      {
+        "source": "net:+5V",
+        "target": "load:L5",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N2969",
+        "target": "load:R6",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N2969",
+        "target": "load:R7",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N2911",
+        "target": "load:C25",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N3216",
+        "target": "load:C3",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N3216",
+        "target": "load:R1",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N2250",
+        "target": "load:C1",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N2250",
+        "target": "load:C24",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N2250",
+        "target": "load:FB1",
+        "label": "connected"
+      },
+      {
+        "source": "net:$1N2250",
+        "target": "load:R6",
+        "label": "connected"
+      }
+    ]
+  },
+  "repo_paths_text": "PCB_CHECKLIST_DIR=<not set> [not set]\nKICAD_SYMBOLS_DIR=<not set> [not set]\nKICAD_FOOTPRINTS_DIR=<not set> [not set]\nORCAD_LIBS_DIR=<not set> [not set]\nWURTH_CADENCE_LIB_DIR=<not set> [not set]\nCADENCE_OSHW_DIR=<not set> [not set]\nRADXA_SOM_PROJECTS_DIR=<not set> [not set]\nEDATASHEETS_SPEC_DIR=<not set> [not set]\nPARTDB_SERVER_DIR=<not set> [not set]",
+  "exports": {
+    "partdb_csv": "C:\\PROJECT\\component_bom\\Schematic\\agentic_hardware_checker_partdb_eds_bomsymbol_FIXED\\agentic_hardware_checker_partdb_eds_bomsymbol\\reports\\e0247b1cee\\partdb\\partdb_parts.csv",
+    "partdb_json": "C:\\PROJECT\\component_bom\\Schematic\\agentic_hardware_checker_partdb_eds_bomsymbol_FIXED\\agentic_hardware_checker_partdb_eds_bomsymbol\\reports\\e0247b1cee\\partdb\\partdb_parts.json",
+    "eds_files": [
+      "C6_560L104YTT.json",
+      "R7_CRCW04021K21FKED.json",
+      "C2_C0402C102K5GACTU.json",
+      "C23_GRM155R61C105KA12D.json",
+      "C24_C1005X5R1C105K.json",
+      "C3_CC0402KRX5R7BB105.json",
+      "R6_RK73H1ETTP2371F.json",
+      "L1_0402HP-2N0XJRW.json",
+      "L5_0402HP-2N0XJRW.json",
+      "C22_C0402HQN500-100GNP.json",
+      "C4_C0402HQN500-100GNP.json",
+      "R1_CR0402-FX-17R8GLF.json",
+      "C1_C1005X7R1H104K_050BB_.json",
+      "C25_C1005X7R1H104K_050BB_.json",
+      "C5_C0402C101J5GAC7867.json",
+      "FB1_BLM15AX102SN1D.json",
+      "FB2_BLM15AX102SN1D.json",
+      "U1_CMD263P3.json",
+      "U3_MIC5305YMLTR.json"
+    ],
+    "hardware_db_dir": "C:\\PROJECT\\component_bom\\Schematic\\agentic_hardware_checker_partdb_eds_bomsymbol_FIXED\\agentic_hardware_checker_partdb_eds_bomsymbol\\reports\\e0247b1cee\\hardware-db"
+  }
+}

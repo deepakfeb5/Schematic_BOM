@@ -1,0 +1,121 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "CMD263P3",
+  "name": "CMD263P3",
+  "description": "IC, RF AMP, 5-11GHz, 22dB GAIN, 16 PIN QFN",
+  "references": [
+    "U1"
+  ],
+  "package": "QFN",
+  "footprint": "",
+  "symbol": "IC/Regulator",
+  "datasheet": "e0247b1cee_datasheet_60c99e0bb1a44259b34b377c7da123b7_CMD263P3_Data_Sheet.pdf",
+  "specifications": {
+    "input_voltage": "3.6 V",
+    "temperature": "-40 85"
+  },
+  "pinSpec": [
+    {
+      "terminalIdentifier": "14",
+      "name": "14",
+      "description": "",
+      "net": "$1N2246"
+    },
+    {
+      "terminalIdentifier": "11",
+      "name": "11",
+      "description": "",
+      "net": "$1N2780"
+    },
+    {
+      "terminalIdentifier": "10",
+      "name": "10",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "5",
+      "name": "5",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "13",
+      "name": "13",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "15",
+      "name": "15",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "3",
+      "name": "3",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "4",
+      "name": "4",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "6",
+      "name": "6",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "7",
+      "name": "7",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "9",
+      "name": "9",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "12",
+      "name": "12",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "17",
+      "name": "17",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "8",
+      "name": "8",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "16",
+      "name": "16",
+      "description": "",
+      "net": "GND"
+    },
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "$1N2792"
+    }
+  ]
+}

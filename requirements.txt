@@ -1,0 +1,8 @@
+flask
+pandas
+openpyxl
+xlrd
+pypdf
+werkzeug
+requests
+pyyaml

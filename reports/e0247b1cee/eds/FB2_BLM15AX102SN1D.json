@@ -1,0 +1,28 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "BLM15AX102SN1D",
+  "name": "BLM15AX102SN1D",
+  "description": "FERRITE BEAD, 1000 OHM, 25%, 300mA, 0402, I TEMP",
+  "references": [
+    "FB2"
+  ],
+  "package": "0402",
+  "footprint": "",
+  "symbol": "Device:Ferrite_Bead",
+  "datasheet": "",
+  "specifications": {},
+  "pinSpec": [
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "$1N460"
+    },
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "+5V"
+    }
+  ]
+}

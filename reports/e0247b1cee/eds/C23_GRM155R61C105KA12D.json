@@ -1,0 +1,28 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "GRM155R61C105KA12D",
+  "name": "GRM155R61C105KA12D",
+  "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+  "references": [
+    "C23"
+  ],
+  "package": "0402",
+  "footprint": "",
+  "symbol": "Device:C",
+  "datasheet": "",
+  "specifications": {},
+  "pinSpec": [
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "$1N460"
+    },
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "GND"
+    }
+  ]
+}

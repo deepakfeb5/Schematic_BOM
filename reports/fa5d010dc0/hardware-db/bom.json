@@ -1,0 +1,543 @@
+[
+  {
+    "ref": "C6",
+    "mpn": "560L104YTT",
+    "value": "",
+    "description": "CAP, SMD, BROADBAND, 16kHz- 40GHz, 0402, 0.1uF, 16V, 25%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "$1N2780"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R7",
+    "mpn": "CRCW04021K21FKED",
+    "value": "",
+    "description": "RES 1.21K 1% 1/16W 0402",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:R",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2969"
+      },
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C2",
+    "mpn": "C0402C102K5GACTU",
+    "value": "",
+    "description": "CAP,SMD,0402,NPO,1nF,50V,10%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2323"
+      }
+    ]
+  },
+  {
+    "ref": "C23",
+    "mpn": "GRM155R61C105KA12D",
+    "value": "",
+    "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N460"
+      },
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C24",
+    "mpn": "C1005X5R1C105K",
+    "value": "",
+    "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2250"
+      }
+    ]
+  },
+  {
+    "ref": "C3",
+    "mpn": "CC0402KRX5R7BB105",
+    "value": "",
+    "description": "CAP,SMD,0402,X5R,1uF,16V,10%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N3216"
+      },
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R6",
+    "mpn": "RK73H1ETTP2371F",
+    "value": "",
+    "description": "RES 2.37K Ohms 1% 1/16W 50V 0402",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:R",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "$1N2969"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2250"
+      }
+    ]
+  },
+  {
+    "ref": "L1",
+    "mpn": "0402HP-2N0XJRW",
+    "value": "",
+    "description": "IND 2.0nH 5% 0402",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:L",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2246"
+      },
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "$1N2323"
+      }
+    ]
+  },
+  {
+    "ref": "L5",
+    "mpn": "0402HP-2N0XJRW",
+    "value": "",
+    "description": "IND 2.0nH 5% 0402",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:L",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "$1N2780"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "+5V"
+      }
+    ]
+  },
+  {
+    "ref": "C22",
+    "mpn": "C0402HQN500-100GNP",
+    "value": "",
+    "description": "CAP,SMD,0402,NPO,10pF,50V,2%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "+5V"
+      }
+    ]
+  },
+  {
+    "ref": "C4",
+    "mpn": "C0402HQN500-100GNP",
+    "value": "",
+    "description": "CAP,SMD,0402,NPO,10pF,50V,2%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2246"
+      },
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R1",
+    "mpn": "CR0402-FX-17R8GLF",
+    "value": "",
+    "description": "RES 17.8 Ohms 1% 1/16W 50V 0402",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:R",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "$1N3216"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N460"
+      }
+    ]
+  },
+  {
+    "ref": "C1",
+    "mpn": "C1005X7R1H104K(050BB)",
+    "value": "",
+    "description": "CAP,SMD,0402,X7R,100nF,50V,10%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2250"
+      }
+    ]
+  },
+  {
+    "ref": "C25",
+    "mpn": "C1005X7R1H104K(050BB)",
+    "value": "",
+    "description": "CAP,SMD,0402,X7R,100nF,50V,10%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2911"
+      },
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C5",
+    "mpn": "C0402C101J5GAC7867",
+    "value": "",
+    "description": "CAP,SMD,0402,NPO,100pF,50V,5%",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:C",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2246"
+      },
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "FB1",
+    "mpn": "BLM15AX102SN1D",
+    "value": "",
+    "description": "FERRITE BEAD, 1000 OHM, 25%, 300mA, 0402, I TEMP",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:Ferrite_Bead",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "$1N2250"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2323"
+      }
+    ]
+  },
+  {
+    "ref": "FB2",
+    "mpn": "BLM15AX102SN1D",
+    "value": "",
+    "description": "FERRITE BEAD, 1000 OHM, 25%, 300mA, 0402, I TEMP",
+    "package": "0402",
+    "footprint": "",
+    "symbol": "Device:Ferrite_Bead",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "1",
+        "name": "1",
+        "net": "$1N460"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "+5V"
+      }
+    ]
+  },
+  {
+    "ref": "U1",
+    "mpn": "CMD263P3",
+    "value": "",
+    "description": "IC, RF AMP, 5-11GHz, 22dB GAIN, 16 PIN QFN",
+    "package": "QFN",
+    "footprint": "",
+    "symbol": "IC/Regulator",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "14",
+        "name": "14",
+        "net": "$1N2246"
+      },
+      {
+        "terminalIdentifier": "11",
+        "name": "11",
+        "net": "$1N2780"
+      },
+      {
+        "terminalIdentifier": "10",
+        "name": "10",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "5",
+        "name": "5",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "13",
+        "name": "13",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "15",
+        "name": "15",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "6",
+        "name": "6",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "7",
+        "name": "7",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "9",
+        "name": "9",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "12",
+        "name": "12",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "17",
+        "name": "17",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "8",
+        "name": "8",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "16",
+        "name": "16",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "2",
+        "net": "$1N2792"
+      }
+    ]
+  },
+  {
+    "ref": "U3",
+    "mpn": "MIC5305YMLTR",
+    "value": "",
+    "description": "IC, LDO REGULATOR, ADJUSTABLE, 1.25V, 0.15A, 6PIN MLF",
+    "package": "",
+    "footprint": "",
+    "symbol": "IC/Regulator",
+    "quantity": "1",
+    "datasheet": "",
+    "parameters": {},
+    "pins": [
+      {
+        "terminalIdentifier": "5",
+        "name": "ADJ",
+        "net": "$1N2969"
+      },
+      {
+        "terminalIdentifier": "6",
+        "name": "VIN",
+        "net": "$1N2911"
+      },
+      {
+        "terminalIdentifier": "1",
+        "name": "EN",
+        "net": "$1N3216"
+      },
+      {
+        "terminalIdentifier": "3",
+        "name": "BYP",
+        "net": "$1N3216"
+      },
+      {
+        "terminalIdentifier": "2",
+        "name": "GND",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "7",
+        "name": "EPAD",
+        "net": "GND"
+      },
+      {
+        "terminalIdentifier": "4",
+        "name": "VOUT",
+        "net": "$1N2250"
+      }
+    ]
+  }
+]

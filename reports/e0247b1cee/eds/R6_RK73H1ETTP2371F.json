@@ -1,0 +1,28 @@
+{
+  "schema": "agentic-hardware-checker/electronic-datasheet-v1",
+  "manufacturerPartNumber": "RK73H1ETTP2371F",
+  "name": "RK73H1ETTP2371F",
+  "description": "RES 2.37K Ohms 1% 1/16W 50V 0402",
+  "references": [
+    "R6"
+  ],
+  "package": "0402",
+  "footprint": "",
+  "symbol": "Device:R",
+  "datasheet": "",
+  "specifications": {},
+  "pinSpec": [
+    {
+      "terminalIdentifier": "1",
+      "name": "1",
+      "description": "",
+      "net": "$1N2969"
+    },
+    {
+      "terminalIdentifier": "2",
+      "name": "2",
+      "description": "",
+      "net": "$1N2250"
+    }
+  ]
+}
